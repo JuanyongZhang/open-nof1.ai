@@ -2,11 +2,13 @@
   "name": "open-nof1.ai",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "cron": "node cron-runner.js"
   },
   "dependencies": {
     "@ai-sdk/deepseek": "^1.0.23",
@@ -18,6 +20,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "dayjs": "^1.11.18",
+    "dotenv": "^16.4.5",
     "exa-js": "^1.10.2",
     "jsonwebtoken": "^9.0.2",
     "lucide-react": "^0.546.0",
